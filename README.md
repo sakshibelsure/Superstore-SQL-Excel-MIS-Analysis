@@ -74,6 +74,7 @@ SQL concepts include:
 - DENSE_RANK()
 
 ## Advanced Excel MIS Dashboard
+The Excel dashboard presents key business performance indicators, interactive visualizations, and actionable insights based on the Sample Superstore dataset.
 
 ## Dashboard Preview
 
@@ -125,9 +126,9 @@ The dashboard includes:
 
 ## Project Files
 
-- SQL Analysis: Available in the SQL folder.
-- Excel MIS Dashboard: Available in the Excel folder.
-- Dashboard Screenshots: Available in the Screenshots folder.
+- SQL Analysis: Available in the `01_SQL` folder.
+- Excel MIS Dashboard: Available in the `02_Excel` folder.
+- Dashboard Screenshots: Available in the `03_Screenshots` folder.
 
 ## Project Outcome
 
