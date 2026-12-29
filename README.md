@@ -21,7 +21,6 @@ The objective is to transform raw sales data into meaningful business insights t
 - Microsoft SQL Server (SSMS)
 - Advanced Microsoft Excel
 - SQL Queries
-- Pivot Tables
 - Excel Charts
 - KPI Analysis
 - Data Cleaning and Validation
