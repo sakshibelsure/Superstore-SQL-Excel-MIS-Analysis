@@ -1,3 +1,3 @@
 Project Screenshots
 
-This folder contains screenshots of the SQL analysis and Advanced Excel MIS Dashboard.
+This folder contains screenshots of the Advanced Excel MIS Dashboard.
