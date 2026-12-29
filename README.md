@@ -34,6 +34,7 @@ The objective is to transform raw sales data into meaningful business insights t
 
 ## Project Structure
 
+```text
 Superstore-SQL-Excel-MIS-Analysis/
 │
 ├── 01_SQL/
@@ -50,6 +51,7 @@ Superstore-SQL-Excel-MIS-Analysis/
 │   └── Superstore_MIS_Dashboard_2.png
 │
 └── README.md
+```
 
 ## SQL Business Analysis
 
