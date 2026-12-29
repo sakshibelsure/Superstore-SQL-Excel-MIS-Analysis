@@ -75,6 +75,16 @@ SQL concepts include:
 
 ## Advanced Excel MIS Dashboard
 
+## Dashboard Preview
+
+### Dashboard Overview
+
+![Superstore MIS Dashboard Overview](03_Screenshots/Superstore_MIS_Dashboard_1.png)
+
+### Dashboard Analysis
+
+![Superstore MIS Dashboard Analysis](03_Screenshots/Superstore_MIS_Dashboard_2.png)
+
 The Excel workbook contains three sheets:
 
 1. Raw_Data
